@@ -1,0 +1,1 @@
+This dataset is fully synthetic and is included only for educational software testing. It is not measured poultry-farm data and must not be used as evidence of real-world model accuracy or animal safety.

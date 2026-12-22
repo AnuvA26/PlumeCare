@@ -1,0 +1,2 @@
+temperature1_c,humidity1_percent,temperature2_c,humidity2_percent,mq135_1_raw,mq135_2_raw,ldr1_raw,ldr2_raw,dht1_valid,dht2_valid,label,data_source,timestamp,uptime_ms
+27.6,49.3,27.3,48.2,1125,1881,579,571,True,True,Good,user-provided real sensor sample,,

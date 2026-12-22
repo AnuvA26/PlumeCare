@@ -1,0 +1,1 @@
+timestamp,uptime_ms,temperature1_c,humidity1_percent,temperature2_c,humidity2_percent,mq135_1_raw,mq135_2_raw,ldr1_raw,ldr2_raw,dht1_valid,dht2_valid,label
